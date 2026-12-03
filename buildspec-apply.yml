@@ -1,0 +1,18 @@
+
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - apt-get update
+      - apt-get install -y curl unzip
+      - curl -o terraform.zip https://releases.hashicorp.com/terraform/1.11.4/terraform_1.11.4_linux_amd64.zip
+      - unzip terraform.zip
+      - mv terraform /usr/local/bin/
+      - terraform version
+
+  build:
+    commands:
+      - terraform init -input=false
+      - terraform apply -input=false -auto-approve tfplan
+      - terraform output
