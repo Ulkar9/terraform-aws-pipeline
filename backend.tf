@@ -10,7 +10,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "ulkar-terraform-state-2026"
+    bucket       = "ulkars3"
     key          = "terraform/terraform.tfstate"
     region       = "us-east-1"
     encrypt      = true
