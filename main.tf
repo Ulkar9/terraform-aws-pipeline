@@ -57,7 +57,4 @@ resource "aws_security_group" "main" {
     Name = "${var.project_name}-sg"
   }
 }
-  tags = {
-    Name = "ulkar-security-group"
-  }
-}
+  
