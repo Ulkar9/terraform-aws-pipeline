@@ -8,7 +8,7 @@ variable "aws_region" {
 variable "project_name" {
   description = "Resurslar üçün prefix"
   type        = string
-  default     = "lab-<adiniz>"
+  default     = "lab-ulkar"
 }
 
 variable "vpc_cidr" {
