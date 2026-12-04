@@ -5,20 +5,18 @@ variable "aws_region" {
   default     = "us-east-1"
 }
 
-variable "vpc_cidr" {
-  description = "VPC CIDR"
+variable "project_name" {
+  description = "Resurslar üçün prefix"
   type        = string
-  default     = "10.0.0.0/16"
+  default     = "lab-<adiniz>"
+}
+
+variable "vpc_cidr" {
+  type    = string
+  default = "10.0.0.0/16"
 }
 
 variable "subnet_cidr" {
-  description = "Subnet CIDR"
-  type        = string
-  default     = "10.0.1.0/24"
-}
-
-variable "availability_zone" {
-  description = "Availability Zone"
-  type        = string
-  default     = "us-east-1a"
+  type    = string
+  default = "10.0.1.0/24"
 }
